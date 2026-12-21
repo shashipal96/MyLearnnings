@@ -1,2 +1,2 @@
 # MyLearnnings
-This is a Demo for Git and Githun Class
+This is a Demo for Git and Githun Class.
